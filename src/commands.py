@@ -1,11 +1,11 @@
-from dataclasses import dataclass
+from dataclasses import dataclass, asdict
+
 
 @dataclass
 class Command:
     name: str
     description: str
 
-test_command = Command(
-    name="test",
-    description="test command"
-)
+
+# using asdict to make json serializable
+test_command = asdict(Command(name="test", description="test command"))
