@@ -1,0 +1,10 @@
+# For more details on how to configure Wrangler, refer to:
+# https://developers.cloudflare.com/workers/wrangler/configuration/
+
+name = "capy-bot"
+main = "src/entry.py"
+compatibility_date = "2025-09-27"
+compatibility_flags = [ "python_workers" ]
+
+[observability]
+enabled = true
